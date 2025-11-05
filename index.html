@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="background-div">
+      <div class="form-container">
+        <!-- form container left -->
+
+        <div class="form-container-left">
+          <div class="form-container-left-top">
+            <h1>Create Your</h1>
+            <h1>Account</h1>
+          </div>
+
+          <div class="form-container-left-bottom">
+            <p>Share your artworks</p>
+            <p>Discover artworks from other artists</p>
+          </div>
+        </div>
+
+        <!-- form container right  -->
+        <div class="form-container-right">
+          <div class="form-container-right-top">
+            <h2>Login Form</h2>
+          </div>
+
+          <form action="/submit" method="post">
+            <div class="input-div">
+              <input
+                type="text"
+                name="Firstname"
+                id="firstname"
+                placeholder="Firstname"
+                required
+              />
+
+              <input
+                type="text"
+                name="Lastname"
+                id="lastname"
+                placeholder="Lastname"
+                required
+              />
+            </div>
+
+            <input
+              type="email"
+              name="Email"
+              id="email"
+              placeholder="Email"
+              required
+            />
+
+            <input
+              type="Password"
+              name="Password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+            <label class="T-C" for="checkbox">
+              <input type="checkbox" name="checkbox" id="checkbox" />
+              <span>Accept Terms and Conditions</span>
+            </label>
+
+            <button class="div-button" type="submit">
+              Join Us
+              <span> <i class="fa-solid fa-arrow-right"></i> </span>
+            </button>
+          </form>
+          <div class="or-container">
+            <div class="or-container-left"></div>
+            <p>or</p>
+            <div class="or-container-right"></div>
+          </div>
+
+          <div class="socials-container">
+            <button class="google-social-button">
+              <span><i class="fa-brands fa-google icon-blue"></i></span>Sign up
+              with Google
+            </button>
+            <button class="apple-social-button">
+              <span><i class="fa-brands fa-apple icon-white"></i></span> up with
+              Apple
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
